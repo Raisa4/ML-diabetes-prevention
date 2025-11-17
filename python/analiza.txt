@@ -1,0 +1,25 @@
+valori 0 in col: X_train:
+HbA1c: nr:2618 percent:32.7% 0s
+Cholesterol_Total: nr:2074 percent:25.9% 0s
+Serum_Urate: nr:1124 percent:14.0% 0s
+Previous_Gestational_Diabetes: nr:3892 percent:48.6% 0s
+valori 0 in col: X_test:
+HbA1c: nr:682 percent:34.1% 0s
+Cholesterol_Total: nr:502 percent:25.1% 0s
+Serum_Urate: nr:311 percent:15.6% 0s
+Previous_Gestational_Diabetes: nr:943 percent:47.2% 0s
+valori 0 in col: y_train:
+Diabetes: nr:791 percent:9.9% 0s
+valori 0 in col: y_test:
+Diabetes: nr:191 percent:9.6% 0s
+
+
+                                count    mean    std     min     25%     50%     75%     max
+Age                           8000.00   44.65  14.40   20.00   32.00   45.00   57.00   69.00
+BMI                           8000.00   29.45   6.17   18.50   24.20   29.50   34.70   40.00
+HbA1c                         8000.00    6.38   5.15    0.00    0.00    6.80   10.90   15.00
+Cholesterol_Total             8000.00  166.70 105.28    0.00    0.00  199.15  249.40  300.00
+Serum_Urate                   8000.00    4.73   2.34    0.00    3.60    5.10    6.60    8.00
+Dietary_Intake_Calories       8000.00 2746.19 722.07 1500.00 2127.75 2725.00 3377.00 4838.00
+Previous_Gestational_Diabetes 8000.00    0.51   0.50    0.00    0.00    1.00    1.00    1.00
+insulin_resistance            8000.00    1.25   0.60    1.00    1.00    1.00    1.00    4.00
